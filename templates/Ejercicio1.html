@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ejercicio 1</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .form-box {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+    .form-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .form-box input[type="number"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .form-box input[type="submit"] {
+      width: 100%;
+      padding: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .form-box input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Formulario de Notas y Asistencia</h2>
+    <form method="post" action="/ejercicio1">
+      Nota 1: <input type="number" name="nota1" min="10" max="70" required><br>
+      Nota 2: <input type="number" name="nota2" min="10" max="70" required><br>
+      Nota 3: <input type="number" name="nota3" min="10" max="70" required><br>
+      Asistencia (%): <input type="number" name="asistencia" min="0" max="100" required><br>
+      <input type="submit" value="Enviar">
+    </form>
+  </div>
+</body>
+</html>
